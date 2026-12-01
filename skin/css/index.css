@@ -1,0 +1,141 @@
+@charset "utf-8";
+
+/*首页banner*/
+.banner{ width:6.4rem; height:4rem; background:url(../images/index-top.png) no-repeat 0 0; background-size:100% 100%; text-align:center; color:#fff; margin:0 auto; float:left;margin-top:0.92rem;}
+.banner .information { width:100%; height:1.1rem; text-align:center; float:left; margin:0 auto; }
+.banner .information h2{ font-size:0.3rem; line-height:0.36rem; margin-top:0.15rem;}
+.banner .information p{ font-size:0.2rem; line-height:0.3rem;}
+
+.banner .img-focus{ width:5.7rem; height:2.5rem; border-radius:0.1rem; margin:0 auto;}
+.banner .img-focus img{ width:100%; height:100%;} 
+
+
+.website{ width:5.68rem; height:auto; padding:0.4rem 0.35rem 0.2rem 0.35rem; margin:0 auto; background:#f1f1f1;}
+.website h3{    font-size: 0.36rem;
+    line-height: 0.4rem;
+    color: #f30b0b;
+    margin-bottom: 0.2rem;}
+.website h3 a{}
+.website p{
+    text-indent:0.52rem;
+	font-size: 0.26rem;
+    line-height: 0.48rem;
+	width:100%;
+	margin:0 auto;
+	text-align:justify;
+	}
+.website a.btn{ width:4.5rem; height:0.56rem; margin:0.2rem auto 0 auto; background:#45babf; color:#fff; border-radius:0.56rem; line-height:0.56rem; color:#fff; font-size:0.24rem; display:block; text-align:center;}
+/*热门文章*/
+
+.hot-article{width:5.68rem; height:auto; padding:0.4rem 0.35rem; margin:0 auto; background:#f1f1f1;}
+.hot-article .t-title{ font-size:0.36rem; color:#333; line-height:0.75rem;}
+.hot-article .list-txt01{ width:100%; height:auto; margin:0 auto;}
+.hot-article .list-txt01 ul{ margin:0; padding:0;}
+.hot-article .list-txt01 li{ list-style:none; width:100%; line-height:0.54rem; font-size:0.26rem; color:#333;overflow: hidden;text-overflow:ellipsis;white-space: nowrap;}
+
+/*常见问题图文带两行描述*/
+
+.cjwt-article{ width:5.7rem; height:auto;padding:0.35rem 0.35rem;margin:0 auto; }
+.cjwt-article h3{ font-size:0.36rem; color:#ed0707; line-height:0.75rem; width:100%; height:1rem;}
+.cjwt-article .list-img01-box{ width:100%; height:auto;  margin:0 auto;}
+.cjwt-article .list-img01-box ul{ margin:0; padding:0;}
+.cjwt-article .list-img01-box li{ list-style:none;  display:block; float:left; width:2.7rem; height:auto;min-height:2.5rem; margin-bottom:0.3rem;}
+.cjwt-article .list-img01-box li img { width:2.7rem; height:2rem; border-radius:0.1rem; margin-bottom:0.1rem;}
+.cjwt-article .list-img01-box li p{ font-size:0.23rem; line-height:0.4rem; color: #f91d1d; text-align:center; padding:0; margin:0;min-height:0.2rem;}
+.cjwt-article .list-img01-box li span{ font-size:0.2rem; line-height:0.2rem; color:#45babf; display:block;text-align:center;}
+.cjwt-article .list-img01-box li:nth-child(2n){ margin-right:0; float:right;} 
+
+
+/*推荐阅读 三篇图文*/
+
+.recommended-art{ width:6.4rem; height:auto; margin:0 auto; background:url(../images/line-yy.gif) no-repeat 0 0; background-size:100%;}
+.recommended-box{ width:5.7rem; height:auto;padding:0.4rem 0.35rem;margin:0 auto;}
+.recommended-box h3{ font-size:0.36rem; color:#333; line-height:0.75rem; width:100%; height:1rem;}
+
+.recommended-box ul{ margin-top:0; padding:0;}
+.recommended-box li{ width:100%; height:auto; padding:0 0 0.3rem 0; float:left; list-style:none; border-bottom:0.01rem #ddd solid; margin-bottom:0.35rem;}
+.recommended-box li img{ width:1.9rem; height:1.43rem;border-radius:0.1rem; float:left;}
+.recommended-box li .detailinfo{ width:3.5rem; float:right;}
+.recommended-box li .detailinfo p{ font-size:0.28rem; line-height:0.4rem; color:#000; text-align: left; width:100%;}
+.recommended-box li .detailinfo .msxx{ width:100%; height:auto; width:100%; font-size:0.2rem; color:#999; margin-top:0.35rem; }
+.recommended-box li .detailinfo .msxx a.ssfl{ display:block; width:auto; float:left;font-size:0.2rem; color:#999; line-height:0.28rem;}
+.recommended-box li .detailinfo .msxx a.ssfl a{ color:#999;}
+.recommended-box li .detailinfo .msxx a.ssfl a:hover,.recommended-box li .detailinfo .msxx a.ssfl a:link,.recommended-box li .detailinfo .msxx a.ssfl a:visited{ color:#999;}
+.recommended-box li .detailinfo .msxx span{ font-size:0.28rem; float:left;}
+.recommended-box li .detailinfo .msxx em.time{ float:right; display:block;font-size:0.2rem; line-height:0.32rem;}
+.recommended-box li:last-child{ margin-bottom:0; border-bottom:none;}
+
+
+
+/*栏目推荐*/
+
+.class-recom { width:6.4rem; height:3.18rem; margin:0 auto; background:#45babf; background-size:100% 100%;}
+.class-recom-box{ width:5.7rem; height:auto; margin:0 auto; }
+.class-recom-box h3{font-size:0.3rem; color:#fff;width:100%;height:0.65rem; display:block; padding-top:0.35rem; text-align:center;}
+.class-recom-box ul{ margin:0; padding:0;}
+.class-recom-box li{ width:2.66rem; height:0.5rem; float:left; list-style:none; border-radius:0.1rem; background:#fff; line-height:0.5rem; color:#666; font-size:0.2rem; font-weight:normal; text-align:center; margin-bottom:0.2rem;}
+.class-recom-box li span{ display:inline-block;  font-size:0.3rem;}
+.class-recom-box li:nth-child(2n){ margin-right:0; float:right;} 
+
+
+/*tab选项卡文章*/
+.tab-article{width:5.7rem; height:auto; padding:0.2rem 0.35rem; margin:0 auto;}
+.tab-article .tab-title{ width:100%; height:auto; margin:0 auto;}
+.tab-article .tab-title h3{ font-size:0.36rem; line-height:0.75rem;}
+.tab-article .tab-title h5{ font-size:0.26rem; color:#999;line-height:0.48rem;}
+
+.tab-cbox{ width:5.7rem; height:auto; margin:0.2rem auto 0 auto; background:#fff;}
+.tab-cbox .tab{ overflow:hidden; height:0.65rem; margin-bottom:0.15rem; color:#ddd;}
+.tab-cbox .tab a{ display:inline-block; padding:0; margin-right:0.18rem; margin-left:0.18rem; text-decoration:none; color:#999; font-size:0.26rem;line-height:0.32rem;}
+.tab-cbox .tab a.none{ border-right:none;margin-left:0;}
+.tab-cbox .tab a:hover{color:#000; text-decoration:none;}
+.tab-cbox .tab a.on{ text-decoration:none; font-size:0.3rem; color:#45babf; font-weight:bold; padding-bottom:0.3rem; background:url(../images/tab-b.gif) no-repeat center bottom;}
+
+.tab-cbox .content{ overflow:hidden; padding:0;}
+.tab-cbox .content ol{ display:none;}
+
+.tab-cbox .content .txt-list { width:100%; height:auto; margin:0 auto;}
+.tab-cbox .content .txt-list ul{ margin:0; padding:0;}
+.tab-cbox .content .txt-list li{ list-style:none; width:100%; line-height:0.54rem; font-size:0.26rem; color:#333;overflow: hidden;text-overflow:ellipsis;white-space: nowrap;}
+
+/*热门图文不带描述*/
+.rmtw-article-box{ width:6.4rem; height:auto; margin:0 auto; background:url(../images/line-yy.gif) no-repeat 0 0; background-size:100%;}
+.rmtw-article{ width:5.7rem; height:auto;padding:0.2rem 0.35rem;margin:0 auto; }
+.rmtw-article h3{ font-size:0.36rem; color:#e20a0a; line-height:0.75rem; width:100%; height:1rem;}
+.rmtw-article .list-img02-box{ width:100%; height:auto; margin:0 auto;}
+.rmtw-article .list-img02-box ul{ margin:0; padding:0;}
+.rmtw-article .list-img02-box li{ list-style:none;  display:block; float:left; width:2.66rem; height:auto; margin-bottom:0.4rem;}
+.rmtw-article .list-img02-box li img { width:2.66rem; height:3.55rem; border-radius:0.1rem; margin-bottom:0.1rem;}
+.rmtw-article .list-img02-box li p{ font-size:0.18rem; line-height:0.3rem; color:#45babf; text-align:center; padding:0; margin:0;}
+.rmtw-article .list-img02-box li:nth-child(2n){ margin-right:0; float:right;}
+/*友情链接*/
+.friend-links{ width:5.7rem; height:auto;padding:0rem 0.35rem 0.4rem 0.35rem;margin:0 auto;}
+.friend-links h5{ font-size:0.24rem; color:#333; line-height:0.6rem; width:100%; height:0.6rem; border-bottom:0.01rem #b2b2b2 solid;}
+.friend-links h5 span{ display:inline; color:#ed3da0;font-size:0.22rem; }
+
+.links-content {    
+    width:100%; 
+    height:auto;  
+    margin:0 auto;
+    margin-top:0.2rem;
+	}
+	
+.links-content	{
+	font-size: 0.2rem;
+    }
+
+.links-content a{
+	line-height: 0.3rem;
+	display: inline-block;
+	width: 1.9rem;
+	text-align: left;
+	white-space: nowrap;
+	color:#999;
+	overflow: hidden;
+	text-overflow:ellipsis;
+	white-space: nowrap;
+	margin:0; 
+	padding:0;
+	
+	}
+.links-content a:hover{ color:#ed3da0; text-decoration:underline;}

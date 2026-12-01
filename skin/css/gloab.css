@@ -1,0 +1,291 @@
+html * {
+	max-width:6.4rem;
+}
+
+body {
+	font-family: "寰蒋闆呴粦", Arial, Helvetica, sans-serif, "瀹嬩綋";
+	font-size: 0.24rem;
+	-webkit-user-select: none;f-con
+	-webkit-backface-visibility: hidden;
+	-webkit-font-smoothing: antialiased;
+	-webkit-tap-highlight-color: rgba(255, 255, 255, 0);
+	margin: 0 auto;
+	position: relative;
+	color: #fd002f;	
+}
+
+
+@font-face {
+  font-family: 'iconfont';  /* project id 1125105 */
+  src: url('//at.alicdn.com/t/font_1125105_hh2tt3i6nkb.eot');
+  src: url('//at.alicdn.com/t/font_1125105_hh2tt3i6nkb.eot?#iefix') format('embedded-opentype'),
+  url('//at.alicdn.com/t/font_1125105_hh2tt3i6nkb.woff2') format('woff2'),
+  url('//at.alicdn.com/t/font_1125105_hh2tt3i6nkb.woff') format('woff'),
+  url('//at.alicdn.com/t/font_1125105_hh2tt3i6nkb.ttf') format('truetype'),
+  url('//at.alicdn.com/t/font_1125105_hh2tt3i6nkb.svg#iconfont') format('svg');
+}
+.iconfont {
+	font-family: "iconfont" !important;
+	font-size: 18px;
+	font-style: normal;
+	-webkit-font-smoothing: antialiased;
+	-webkit-text-stroke-width: 0.2px;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.iconfont.icon-size-gray{ 
+    font-size:0.16rem;
+	color:gray;
+	margin-right:0.15rem;
+	}
+
+.iconfont.icon-size-white{ 
+    font-size:0.45rem;
+	color:#fff;
+	}	
+
+.iconfont.icon-size-yellow{ 
+    font-size:0.45rem;
+	color:#ed3da0;
+	border-radius:0.6rem; 
+	background:#fff; 
+	}	
+
+.iconfont.icon-size-chat{ 
+    font-size:0.3rem;
+	color:#1ccc25;
+	}
+
+.iconfont.icon-size-adv1{ 
+	color:#fcb230;
+	}
+
+
+
+.iconfont.intro{ font-size:0.3rem; color:#fff;}
+.iconfont.white{ font-size:0.3rem; color:#fff; }
+.iconfont.chat{ font-size:0.36rem; color:#fff;}
+.iconfont.tel-btn{ font-size:0.32rem; color:#fff;}
+.iconfont.blue{ font-size:0.16rem; color:#ed3da0;}
+.iconfont.yellow{ font-size:0.16rem; color:#febd2d;}
+.iconfont.w60{ color:#fff; font-size:0.64rem;}
+.iconfont.good{ font-size:0.2rem;}
+
+
+
+/*鍏叡鏍峰紡*/
+a{text-decoration:none;cursor:pointer;transition:all .3s;outline:none; color:#333;}
+ul{list-style:none}
+.text-indent{text-indent: 0.2rem;}
+.text-main{color: #ff6692;}
+.text-yellow{color: #fc6300;}
+.text-white{color: #fff;}
+.text-center{text-align: center;}
+.text-whitespace{padding-left:0.15rem;padding-right:0.15rem;-webkit-box-sizing:border-box;box-sizing:border-box}
+.spict{padding: 0.05rem; background: #efefef;}
+.border{border: 0.01rem solid #ddd;}
+.border-bottom{border-bottom: 1px solid #EFEFEF;}
+.padding{padding: 0.2rem;}
+.mt20{margin-top: 0.2rem;}
+.mt25{margin-top: 0.25rem;}
+.mt30{margin-top: 0.3rem;}
+.mt40{margin-top: 0.4rem;}
+.fl{ float:left;}
+.fr { float:right;}
+.clear{clear:both;height:0;line-height:0;font-size:0;}
+.text-whitespace{padding-left: 0.2rem; padding-right: 0.2rem;}
+.line-20{
+	width: 100%;
+	height: 0.2rem;
+	overflow: hidden;
+	background: #ededed;
+}
+
+
+
+input[type="button"], input[type="submit"], input[type="reset"] {-webkit-appearance: none;}
+input:focus, textarea:focus {outline: none;}
+textarea {  -webkit-appearance: none;}   
+input:focus{-webkit-tap-highlight-color:rgba(0,0,0,0);}
+input{
+    outline: none;
+    -webkit-appearance: none; 
+    -webkit-appearance: none;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+
+
+-webkit-user-modify:read-write-plaintext-only;}
+.layout {
+	width: 100%;
+	height: auto;
+	overflow: hidden;
+}
+
+.container100{width:6.4rem;height: auto;overflow: hidden; margin: 0 auto;}
+.container{width:6rem;height: auto;overflow: hidden; margin: 0 auto;}
+.line20{
+
+	width: 100%;
+	height: 0.2rem;
+	background-color: #f3f3f3;
+}
+
+/*澶撮儴*/
+.a_txt{display:none}
+
+/*绉诲姩绔鑸�*/
+@media screen and (max-width: 1920px) and (min-width: 0px){
+.head{display:none}
+.moblie_head{ 
+    display:block;
+	height:0.75rem;
+	background:#fff;
+	position:fixed;
+	top:0;
+	width:100%;
+	z-index:9999;
+	padding-bottom:0.15rem;
+    margin-top:0.75rem;
+	}
+.moblie_head .fl{
+    padding-top:0.15rem;
+	margin-left:0.2rem; 
+	width:4.8rem;
+	}
+.moblie_head .fl img{ 
+    width:1.3rem; 
+	height:0.6rem; 
+	float:left;
+	}
+.moblie_head .fl h1,.moblie_head .fl h2{ 
+    font-size:0.24rem; 
+	color:#f50e0e; 
+	font-weight:bold; 
+	float:left; 
+	margin-top:0.1rem;
+	}
+.moblie_head .fl h1 span,.moblie_head .fl h2 span{ 
+    color:#45babf; 
+	font-size:0.18rem;
+	}
+.moblie_head .fr{
+    padding-top:0.15rem;
+	margin-right:0.3rem;}
+.moblie_head .fr a img{
+    height:0.35rem;
+	vertical-align:top; 
+	margin-top:0.2rem;
+	}
+
+
+.a_txt{ 
+    display:block;
+	position:fixed;
+	top:0;
+	width:0;
+	height:0;
+	overflow:hidden;
+	z-index:10000;
+	}
+.a_txt .div1{
+    position:absolute;
+	width:100%;
+	height:100%;
+	background:#0b0d19;
+	filter:alpha(opacity=0);
+	opacity:0;
+	left:0;
+	top:0;
+	z-index:1;
+	}
+.a_txt .div2{
+    position:absolute;
+	width:20%;
+	left:0;
+	top:5%;
+	z-index:100;
+	text-align:center;
+	filter:alpha(opacity=0);
+	opacity:0;
+	}
+.a_txt .div2 img{ width:0.43rem; height:0.43rem;}	
+.a_txt .div3{
+    position:absolute;
+	width:80%;
+	right:0;
+	top:0;
+	background:#0b0d19;
+	height:100%;
+	z-index:100;
+	right:-80%;
+	}
+.a_txt .div3 ul{
+    padding-left:5%;
+	padding-right:5%;
+	}
+.a_txt .div3 ul li{
+    border-bottom:0.02rem solid #232530;
+	}
+.a_txt .div3 ul li a{
+    display:block;
+	height:0.6rem;
+	color:#fff;
+	line-height:0.6rem;
+	padding-left:5%;
+	font-size:0.26rem;
+	}
+.a_txt .div3 ul li .a_js2{-webkit-transition:all 0s;-moz-transition:all 0s;transition:all 0s}
+.a_txt .div3 ul li .a_js2_on{-webkit-transition:all 0s;-moz-transition:all 0s;transition:all 0s}
+.a_txt .div3 ul li .a_txt2{display:none}
+.a_txt .div3 ul li .a_txt2 a{height:0.48rem;line-height:0.48rem;font-size:0.2rem;}
+
+}
+
+/*澶撮儴鍏憡*/
+
+.goodnews { width:6rem; padding:0.1rem 0.2rem; height:0.55rem; background:#45babf;}
+.goodnews span{ display:block; margin-top:0.15rem; float:left;}
+.goodnews p{ display:inline;font-size:0.22rem; color:#fff; line-height:0.55rem; margin-left:0.12rem; }
+
+
+/**搴曢儴娴獥**/
+.xfbot_m2{ width:100%; height:0.9rem; background:#45babf;  position:fixed;bottom:0; z-index:99;margin:0 auto;}
+.xfbot2{ width:6.4rem; margin:0 auto; height:0.9rem; overflow:hidden;}
+.xfbot2 ul{ margin:0; padding:0;}
+.xfbot2 li{ display:block; float:left; line-height:0.9rem; font-size:0.24rem;}
+.xfbot2 li.w215{ width:2rem; background:#45babf; padding-left:0.20rem;}
+.xfbot2 li.w180{ width:1.8rem; background:#45babf; float:right; padding-left:0.2rem;}
+.xfbot2 li.w200{ width:1.8rem; padding-left:0.35rem;}
+.xfbot2 li a{ color:#fff;}
+.xfbot2 li img{ width:0.44rem; height:0.44rem; margin-right:0.1rem;}
+
+
+/**搴曢儴鐗堟潈淇℃伅**/
+.footer{ width:100%; height:2.85rem; margin:0 auto; background:url(../images/bottom-bg.gif) no-repeat 0 0; background-size:100% 100%;}
+.footer .f-con{ width:6rem; height:auto; margin:0 0 0 0.3rem; color:#8a8a8a;}
+.footer .f-con h4{ font-size:0.24rem; color:#45babf; line-height:0.7rem; font-weight:bold;}
+.footer .f-con .siteapp{ width:100%; height:3.4rem;}
+.footer .f-con .siteapp a{ display:inline-block; float:left; width:1.37rem; height:0.4rem; border-radius:0.05rem; background:#4a4d4f; text-align:center; line-height:0.4rem; color:#fff; font-size:0.15rem; margin-right:0.13rem;margin-bottom:0.1rem;}
+.footer .f-con .siteapp a.b2{ background:#1f2122; color:#777;}
+.footer .f-con p{ width:100%;font-size:0.2rem; color:#8a8a8a; line-height:0.38rem;display:block;}
+.footer .f-con p.tel{ color:#45babf; }
+.footer .f-con p em{ color:#45babf;}
+/******源站地址http://dy.szvht.cn/防我页面死全家=========技术支持微信A62M5B======******/
+
+
+#wechat{width:4rem;background:#fff;padding-bottom:0.25rem;position:fixed;left:1.2rem;top:2rem;box-shadow: 0rem 0rem 0.7rem #45babf;display:none;}
+	#wechat .font{width:4rem;height:0.7rem;background:#45babf;font-size:0.28rem;color:#fff;text-align: center;line-height:0.7rem;font-weight: bold;}
+	#wechat .font #closeBtn{position:absolute;width:0.32rem;height:0.32rem;right:0.32rem;top:0;}
+	#wechat img{width:3.5rem;height:3.5rem;display:block;margin:0 auto;border:0;padding-top:0.2rem;}
+	#wechat textarea{height:0.1rem;}
+	#wechat #sl{opacity:0;filter:alpha(opacity=0);margin:0;padding:0;}
+	#wechat .copy{margin-bottom:0.2rem;}
+	#wechat a{text-align:center;width:2.6rem;height:0.65rem;display:block;color:#fff;background:#45babf;margin:0rem auto;font-size:0.26rem;font-weight:bold;line-height:0.65rem;padding:0;}
+
+.bd-lxb{ width:100%;position:fixed; top:0; z-index:99;}
+.lxb-num { width:4.2rem; height:0.54rem; line-height0.54rem; border-radius:0.54rem; text-indent:0.2rem; font-size:0.24rem; border:0.01rem solid #ccc;color:#999; float:left; margin-left:0.2rem;background:#fff;}
+.lxb-btn { width:1.6rem; height:0.54rem; background:#45babf; color:#fff; font-size:0.24rem; line-height:0.54rem; text-align: center;float:right;border-radius:0.54rem; margin-right:0.2rem; cour}
+.bd-lxb input[type="button"]{ border:none;cursor:pointer;}
+.bd-lxb input[type="text"]{ padding:0;}
